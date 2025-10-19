@@ -1,0 +1,21 @@
+# Nix build results
+result
+result-*
+
+# Direnv
+.direnv/
+.envrc
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Note: We COMMIT lib/generated/*.nix files (Option A)
+# This allows users to use the library without Nickel installed
